@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv*/
+
+# raw and intermediate patient data are never committed (download from TCIA)
+data/raw/
+data/cohort/
+data/features/
+data/synthetic_raw/
+data/external/*/*.csv
+data/external/*/crops/
+*.dcm
+*.npz
+*.log
+training_log.csv
+
+# shipped: data/splits.json, results/**, data/external/*/validation/, data/external/*/within_cv/

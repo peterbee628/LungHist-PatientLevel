@@ -1,0 +1,55 @@
+{
+  "n_patients": 349,
+  "auc": 0.666779488915214,
+  "balanced_accuracy": 0.49517684887459806,
+  "brier": 0.20915674455449074,
+  "per_class": {
+    "nsclc": {
+      "n": 311,
+      "sensitivity": 0.9903536977491961,
+      "specificity": 0.0
+    },
+    "sclc": {
+      "n": 38,
+      "sensitivity": 0.0,
+      "specificity": 0.9903536977491961
+    }
+  },
+  "confusion_matrix": [
+    [
+      308,
+      3
+    ],
+    [
+      38,
+      0
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.666779488915214,
+    "ci_low": 0.5814837535962092,
+    "ci_high": 0.7447178033508207,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.49517684887459806,
+    "ci_low": 0.4887459807073955,
+    "ci_high": 0.5,
+    "n_boot": 2000
+  },
+  "auc_per_repeat": {
+    "mean": 0.6524877305804704,
+    "sd": 0.023156048480997105,
+    "values": [
+      0.6606870874936537,
+      0.6493484515146386,
+      0.6409290912167879,
+      0.6866644102216958,
+      0.6248096124555762
+    ]
+  },
+  "task": "sclc_vs_nsclc",
+  "features": "radiomics_tumour",
+  "model": "random_forest",
+  "n_features_input": 107
+}

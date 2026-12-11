@@ -1,0 +1,62 @@
+{
+  "n_patients": 349,
+  "auc": 0.6357251650025385,
+  "balanced_accuracy": 0.4967845659163987,
+  "brier": 0.20166346533856808,
+  "per_class": {
+    "nsclc": {
+      "n": 311,
+      "sensitivity": 0.9935691318327974,
+      "specificity": 0.0
+    },
+    "sclc": {
+      "n": 38,
+      "sensitivity": 0.0,
+      "specificity": 0.9935691318327974
+    }
+  },
+  "confusion_matrix": [
+    [
+      309,
+      2
+    ],
+    [
+      38,
+      0
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.6357251650025385,
+    "ci_low": 0.544415298696903,
+    "ci_high": 0.728974868844136,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.4967845659163987,
+    "ci_low": 0.4919614147909968,
+    "ci_high": 0.5,
+    "n_boot": 2000
+  },
+  "auc_per_repeat": {
+    "mean": 0.5888982907429345,
+    "sd": 0.037515912730386625,
+    "values": [
+      0.6122017261804027,
+      0.5232695887629041,
+      0.6072939583685903,
+      0.6096632255880859,
+      0.5920629548146894
+    ]
+  },
+  "task": "sclc_vs_nsclc",
+  "features": "ct_cube",
+  "model": "deep_ctfm3d",
+  "repeats": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "derived_from": "three_class model"
+}

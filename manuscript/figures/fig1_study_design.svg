@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="406.08pt" height="259.344pt" viewBox="0 0 406.08 259.344" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T11:55:16.609004</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 259.344 
+L 406.08 259.344 
+L 406.08 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.99432 110.744438 
+L 126.90648 110.744438 
+Q 131.7276 110.744438 131.7276 105.962738 
+L 131.7276 25.869263 
+Q 131.7276 21.087562 126.90648 21.087562 
+L 9.99432 21.087562 
+Q 5.1732 21.087562 5.1732 25.869263 
+L 5.1732 105.962738 
+Q 5.1732 110.744438 9.99432 110.744438 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #e8f1fc; stroke: #257de0; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 9.99432 180.477563 
+L 126.90648 180.477563 
+Q 131.7276 180.477563 131.7276 175.695863 
+L 131.7276 123.495638 
+Q 131.7276 118.713938 126.90648 118.713938 
+L 9.99432 118.713938 
+Q 5.1732 118.713938 5.1732 123.495638 
+L 5.1732 175.695863 
+Q 5.1732 180.477563 9.99432 180.477563 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 9.99432 250.210688 
+L 126.90648 250.210688 
+Q 131.7276 250.210688 131.7276 245.428988 
+L 131.7276 193.228763 
+Q 131.7276 188.447063 126.90648 188.447063 
+L 9.99432 188.447063 
+Q 5.1732 188.447063 5.1732 193.228763 
+L 5.1732 245.428988 
+Q 5.1732 250.210688 9.99432 250.210688 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 152.61912 55.754888 
+L 263.50488 55.754888 
+Q 268.326 55.754888 268.326 50.973187 
+L 268.326 25.869263 
+Q 268.326 21.087562 263.50488 21.087562 
+L 152.61912 21.087562 
+Q 147.798 21.087562 147.798 25.869263 
+L 147.798 50.973187 
+Q 147.798 55.754888 152.61912 55.754888 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #f3f3f3; stroke: #c2c2c2; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 207.86112 56.3526 
+Q 207.86112 60.735825 207.86112 64.112819 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 209.46112 60.912819 
+L 207.86112 64.112819 
+L 206.26112 60.912819 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 152.61912 100.384088 
+L 263.50488 100.384088 
+Q 268.326 100.384088 268.326 95.602388 
+L 268.326 70.498463 
+Q 268.326 65.716763 263.50488 65.716763 
+L 152.61912 65.716763 
+Q 147.798 65.716763 147.798 70.498463 
+L 147.798 95.602388 
+Q 147.798 100.384088 152.61912 100.384088 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #f3f3f3; stroke: #c2c2c2; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 207.86112 100.9818 
+Q 207.86112 105.365025 207.86112 108.742019 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 209.46112 105.542019 
+L 207.86112 108.742019 
+L 206.26112 105.542019 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 152.61912 145.013288 
+L 263.50488 145.013288 
+Q 268.326 145.013288 268.326 140.231588 
+L 268.326 115.127663 
+Q 268.326 110.345963 263.50488 110.345963 
+L 152.61912 110.345963 
+Q 147.798 110.345963 147.798 115.127663 
+L 147.798 140.231588 
+Q 147.798 145.013288 152.61912 145.013288 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #f3f3f3; stroke: #c2c2c2; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 207.86112 145.611 
+Q 207.86112 149.994225 207.86112 153.371219 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 209.46112 150.171219 
+L 207.86112 153.371219 
+L 206.26112 150.171219 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 152.61912 204.784538 
+L 263.50488 204.784538 
+Q 268.326 204.784538 268.326 200.002838 
+L 268.326 159.756863 
+Q 268.326 154.975163 263.50488 154.975163 
+L 152.61912 154.975163 
+Q 147.798 154.975163 147.798 159.756863 
+L 147.798 200.002838 
+Q 147.798 204.784538 152.61912 204.784538 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #f3f3f3; stroke: #c2c2c2; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 138.7584 137.6415 
+Q 141.97248 137.6415 144.180329 137.6415 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 140.980329 136.0415 
+L 144.180329 137.6415 
+L 140.980329 139.2415 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 287.20872 110.744438 
+L 396.08568 110.744438 
+Q 400.9068 110.744438 400.9068 105.962738 
+L 400.9068 25.869263 
+Q 400.9068 21.087562 396.08568 21.087562 
+L 287.20872 21.087562 
+Q 282.3876 21.087562 282.3876 25.869263 
+L 282.3876 105.962738 
+Q 282.3876 110.744438 287.20872 110.744438 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #e8f1fc; stroke: #257de0; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 287.20872 180.477563 
+L 396.08568 180.477563 
+Q 400.9068 180.477563 400.9068 175.695863 
+L 400.9068 123.495638 
+Q 400.9068 118.713938 396.08568 118.713938 
+L 287.20872 118.713938 
+Q 282.3876 118.713938 282.3876 123.495638 
+L 282.3876 175.695863 
+Q 282.3876 180.477563 287.20872 180.477563 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 287.20872 250.210688 
+L 396.08568 250.210688 
+Q 400.9068 250.210688 400.9068 245.428988 
+L 400.9068 193.228763 
+Q 400.9068 188.447063 396.08568 188.447063 
+L 287.20872 188.447063 
+Q 282.3876 188.447063 282.3876 193.228763 
+L 282.3876 245.428988 
+Q 282.3876 250.210688 287.20872 250.210688 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #e0f6f1; stroke: #00b894; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 275.3568 65.916 
+Q 278.57088 65.916 280.778729 65.916 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 277.578729 64.316 
+L 280.778729 65.916 
+L 277.578729 67.516 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 275.3568 149.59575 
+Q 278.57088 149.59575 280.778729 149.59575 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 277.578729 147.99575 
+L 280.778729 149.59575 
+L 277.578729 151.19575 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 275.3568 219.328875 
+Q 278.57088 219.328875 280.778729 219.328875 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 277.578729 217.728875 
+L 280.778729 219.328875 
+L 277.578729 220.928875 
+z
+" clip-path="url(#peead20ad9d)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 133.13376 65.916 
+L 138.7584 65.916 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 133.13376 149.59575 
+L 138.7584 149.59575 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 133.13376 219.328875 
+L 138.7584 219.328875 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 138.7584 219.328875 
+L 138.7584 65.916 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 268.92864 137.6415 
+L 275.3568 137.6415 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 275.3568 219.328875 
+L 275.3568 65.916 
+" clip-path="url(#peead20ad9d)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="6.1776" y="14.689371" transform="rotate(-0 6.1776 14.689371)">a  Cohorts</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="146.7936" y="14.689371" transform="rotate(-0 146.7936 14.689371)">b  Common input pipeline</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="283.392" y="14.689371" transform="rotate(-0 283.392 14.689371)">c  Evaluation</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="10.99872" y="32.505722" transform="rotate(-0 10.99872 32.505722)">Development: Lung-PET-CT-Dx</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 45.953124)">357 annotated patients; 354 built</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 53.800423)">Reader bounding boxes on axial CT</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 62.268691)">ADC 250 · SCC 61 · SCLC 38</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 69.510521)">(large cell, n = 5, excluded)</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 77.36557)">Tasks: three-class (n = 349),</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 85.220619)">SCLC vs NSCLC (n = 349),</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 93.075667)">ADC vs SCC (n = 311)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="10.99872" y="130.132097" transform="rotate(-0 10.99872 130.132097)">External 1: NSCLC-Radiomics</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 143.608078)">422 patients, RTSTRUCT GTV-1</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 151.426798)">Stage I-IIIb, radiotherapy, 3 mm CT</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 159.896519)">ADC 51 · SCC 152 used</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="10.99872" y="199.865222" transform="rotate(-0 10.99872 199.865222)">External 2: NSCLC Radiogenomics</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 213.34314)">144 patients with DICOM SEG</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 221.159923)">Resected, mostly T1-T2, ~1.25 mm CT</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(10.99872 229.629644)">ADC 112 · SCC 29 used</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="32.505722" transform="rotate(-0 153.62352 32.505722)">Patient-level CT volume (HU)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="45.907593" transform="rotate(-0 153.62352 45.907593)">acquisition holding the annotation</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="77.134922" transform="rotate(-0 153.62352 77.134922)">Per-slice bounding boxes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="90.573121" transform="rotate(-0 153.62352 90.573121)">expert contours -&gt; one box per slice</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="121.764122" transform="rotate(-0 153.62352 121.764122)">Crop +10 mm, 1 mm isotropic</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="135.175196" transform="rotate(-0 153.62352 135.175196)">mask: largest component &gt; −500 HU</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="153.62352" y="166.393322" transform="rotate(-0 153.62352 166.393322)">Features / models</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(153.62352 179.832974)">size · radiomics (tumour, box, contour)</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(153.62352 187.688023)">CT-FM embeddings · 2.5D MIL</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(153.62352 195.543072)">3D CT-FM · metadata (shortcut check)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="288.21312" y="32.505722" transform="rotate(-0 288.21312 32.505722)">1  Internal nested CV</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 45.945374)">5 folds x 5 repeats, split by patient</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 53.800423)">All preprocessing inside training folds</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 61.655472)">Inner 3-fold grid search</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 69.546849)">Patient-bootstrap 95% CI;</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 77.364117)">paired comparison with size model</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="288.21312" y="130.132097" transform="rotate(-0 288.21312 130.132097)">2  External validation</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 144.184968)">Models fitted once on all 311</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 151.463126)">internal ADC/SCC patients;</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 159.281847)">applied unchanged (AUC, calibration)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="288.21312" y="199.865222" transform="rotate(-0 288.21312 199.865222)">3  Within-cohort nested CV</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 213.341203)">Same pipeline trained inside each</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 221.122142)">external cohort: is there any</text>
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #191919" transform="translate(288.21312 229.014972)">histology signal in these images?</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="peead20ad9d">
+   <rect x="2.16" y="2.16" width="401.76" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

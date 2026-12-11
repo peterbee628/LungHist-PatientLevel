@@ -1,0 +1,190 @@
+{
+  "size": {
+    "n_patients": 141,
+    "auc": 0.604371921182266,
+    "balanced_accuracy": 0.5715825123152709,
+    "brier": 0.3590034962052016,
+    "per_class": {
+      "adenocarcinoma": {
+        "n": 112,
+        "sensitivity": 0.9017857142857143,
+        "specificity": 0.2413793103448276
+      },
+      "squamous_cell": {
+        "n": 29,
+        "sensitivity": 0.2413793103448276,
+        "specificity": 0.9017857142857143
+      }
+    },
+    "confusion_matrix": [
+      [
+        101,
+        11
+      ],
+      [
+        22,
+        7
+      ]
+    ],
+    "auc_ci": {
+      "estimate": 0.604371921182266,
+      "ci_low": 0.4932189039408867,
+      "ci_high": 0.7176724137931034,
+      "n_boot": 2000
+    },
+    "balanced_accuracy_ci": {
+      "estimate": 0.5715825123152709,
+      "ci_low": 0.49753694581280783,
+      "ci_high": 0.6577894088669951,
+      "n_boot": 2000
+    },
+    "calibration_intercept": -0.3047282084319702,
+    "calibration_slope": 0.3441262405677831,
+    "internal_inner_auc": 0.7765896921017403,
+    "chosen_params": {
+      "clf__C": "10.0",
+      "select__k": "10"
+    }
+  },
+  "radiomics_tumour": {
+    "n_patients": 141,
+    "auc": 0.625615763546798,
+    "balanced_accuracy": 0.5671182266009852,
+    "brier": 0.37601956772625383,
+    "per_class": {
+      "adenocarcinoma": {
+        "n": 112,
+        "sensitivity": 0.8928571428571429,
+        "specificity": 0.2413793103448276
+      },
+      "squamous_cell": {
+        "n": 29,
+        "sensitivity": 0.2413793103448276,
+        "specificity": 0.8928571428571429
+      }
+    },
+    "confusion_matrix": [
+      [
+        100,
+        12
+      ],
+      [
+        22,
+        7
+      ]
+    ],
+    "auc_ci": {
+      "estimate": 0.625615763546798,
+      "ci_low": 0.5119919950738916,
+      "ci_high": 0.7377155172413791,
+      "n_boot": 2000
+    },
+    "balanced_accuracy_ci": {
+      "estimate": 0.5671182266009852,
+      "ci_low": 0.48860837438423643,
+      "ci_high": 0.6616379310344828,
+      "n_boot": 2000
+    },
+    "calibration_intercept": -0.010261363077500571,
+    "calibration_slope": 0.24068735885614667,
+    "internal_inner_auc": 0.8498900363358194,
+    "chosen_params": {
+      "clf__C": "0.1",
+      "select__k": "50"
+    }
+  },
+  "radiomics_box": {
+    "n_patients": 141,
+    "auc": 0.6714901477832512,
+    "balanced_accuracy": 0.6226908866995073,
+    "brier": 0.34698070895822136,
+    "per_class": {
+      "adenocarcinoma": {
+        "n": 112,
+        "sensitivity": 0.8660714285714286,
+        "specificity": 0.3793103448275862
+      },
+      "squamous_cell": {
+        "n": 29,
+        "sensitivity": 0.3793103448275862,
+        "specificity": 0.8660714285714286
+      }
+    },
+    "confusion_matrix": [
+      [
+        97,
+        15
+      ],
+      [
+        18,
+        11
+      ]
+    ],
+    "auc_ci": {
+      "estimate": 0.6714901477832512,
+      "ci_low": 0.561876539408867,
+      "ci_high": 0.7811037561576354,
+      "n_boot": 2000
+    },
+    "balanced_accuracy_ci": {
+      "estimate": 0.6226908866995073,
+      "ci_low": 0.5320043103448276,
+      "ci_high": 0.7172105911330049,
+      "n_boot": 2000
+    },
+    "calibration_intercept": -0.46464607738569613,
+    "calibration_slope": 0.4217552041280653,
+    "internal_inner_auc": 0.8307611397972844,
+    "chosen_params": {
+      "clf__C": "0.1",
+      "select__k": "20"
+    }
+  },
+  "radiomics_gtv": {
+    "n_patients": 141,
+    "auc": 0.6206896551724138,
+    "balanced_accuracy": 0.5115455665024631,
+    "brier": 0.40968946489109503,
+    "per_class": {
+      "adenocarcinoma": {
+        "n": 112,
+        "sensitivity": 0.9196428571428571,
+        "specificity": 0.10344827586206896
+      },
+      "squamous_cell": {
+        "n": 29,
+        "sensitivity": 0.10344827586206896,
+        "specificity": 0.9196428571428571
+      }
+    },
+    "confusion_matrix": [
+      [
+        103,
+        9
+      ],
+      [
+        26,
+        3
+      ]
+    ],
+    "auc_ci": {
+      "estimate": 0.6206896551724138,
+      "ci_low": 0.5138469827586206,
+      "ci_high": 0.7241379310344827,
+      "n_boot": 2000
+    },
+    "balanced_accuracy_ci": {
+      "estimate": 0.5115455665024631,
+      "ci_low": 0.4592056650246305,
+      "ci_high": 0.5766625615763546,
+      "n_boot": 2000
+    },
+    "calibration_intercept": 1.8717707474407739,
+    "calibration_slope": 0.15439297691603154,
+    "internal_inner_auc": 0.8498900363358194,
+    "chosen_params": {
+      "clf__C": "0.1",
+      "select__k": "50"
+    }
+  }
+}

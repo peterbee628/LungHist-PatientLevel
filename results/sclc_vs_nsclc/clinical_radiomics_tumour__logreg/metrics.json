@@ -1,0 +1,55 @@
+{
+  "n_patients": 349,
+  "auc": 0.6694026061939415,
+  "balanced_accuracy": 0.628998138432899,
+  "brier": 0.4389232837887283,
+  "per_class": {
+    "nsclc": {
+      "n": 311,
+      "sensitivity": 0.6527331189710611,
+      "specificity": 0.6052631578947368
+    },
+    "sclc": {
+      "n": 38,
+      "sensitivity": 0.6052631578947368,
+      "specificity": 0.6527331189710611
+    }
+  },
+  "confusion_matrix": [
+    [
+      203,
+      108
+    ],
+    [
+      15,
+      23
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.6694026061939415,
+    "ci_low": 0.5816487561347098,
+    "ci_high": 0.7511423252665427,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.628998138432899,
+    "ci_low": 0.5455237772888814,
+    "ci_high": 0.7079455068539516,
+    "n_boot": 2000
+  },
+  "auc_per_repeat": {
+    "mean": 0.6627686579793536,
+    "sd": 0.01862735982818368,
+    "values": [
+      0.6782873582670502,
+      0.6665256388559825,
+      0.676425791166018,
+      0.6605178541208326,
+      0.6320866474868844
+    ]
+  },
+  "task": "sclc_vs_nsclc",
+  "features": "clinical_radiomics_tumour",
+  "model": "logreg",
+  "n_features_input": 110
+}

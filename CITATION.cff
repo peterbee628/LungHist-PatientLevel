@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "LungHist-PatientLevel: patient-level evaluation and external validation of CT-based lung cancer histology prediction"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/peterbee628/LungHist-PatientLevel"
+authors:
+  - family-names: Chou
+    given-names: Lien-Feng
+    affiliation: "Central Taiwan University of Science and Technology; Nantou Hospital, Ministry of Health and Welfare"
+  - family-names: Peng
+    given-names: Bing-Ru
+    affiliation: "Central Taiwan University of Science and Technology"
+  - family-names: Chien
+    given-names: Shou-Wei
+    affiliation: "Nantou Hospital, Ministry of Health and Welfare"
+preferred-citation:
+  type: article
+  title: "Tumour size, not tumour biology: patient-level evaluation and external validation of CT-based prediction of lung cancer histology"
+  authors:
+    - family-names: Chou
+      given-names: Lien-Feng
+    - family-names: Peng
+      given-names: Bing-Ru
+    - family-names: Chien
+      given-names: Shou-Wei
+  year: 2026
+  notes: "Manuscript under review; journal, volume and DOI to be added on publication."

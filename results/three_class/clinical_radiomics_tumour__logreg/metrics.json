@@ -1,0 +1,67 @@
+{
+  "n_patients": 349,
+  "auc": 0.7655450994631621,
+  "balanced_accuracy": 0.5591498418176589,
+  "brier": 0.4990971170986611,
+  "per_class": {
+    "adenocarcinoma": {
+      "n": 250,
+      "sensitivity": 0.696,
+      "specificity": 0.8080808080808081
+    },
+    "squamous_cell": {
+      "n": 61,
+      "sensitivity": 0.639344262295082,
+      "specificity": 0.8194444444444444
+    },
+    "small_cell": {
+      "n": 38,
+      "sensitivity": 0.34210526315789475,
+      "specificity": 0.8327974276527331
+    }
+  },
+  "confusion_matrix": [
+    [
+      174,
+      36,
+      40
+    ],
+    [
+      10,
+      39,
+      12
+    ],
+    [
+      9,
+      16,
+      13
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.7655450994631621,
+    "ci_low": 0.7163504026153085,
+    "ci_high": 0.8096197682600843,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.5591498418176589,
+    "ci_low": 0.4917191544434857,
+    "ci_high": 0.6243134886396319,
+    "n_boot": 2000
+  },
+  "auc_per_repeat": {
+    "mean": 0.7606956011728097,
+    "sd": 0.012842966171348601,
+    "values": [
+      0.7690438183519577,
+      0.7692432980917469,
+      0.7520975205839653,
+      0.7708410409503942,
+      0.7422523278859842
+    ]
+  },
+  "task": "three_class",
+  "features": "clinical_radiomics_tumour",
+  "model": "logreg",
+  "n_features_input": 110
+}

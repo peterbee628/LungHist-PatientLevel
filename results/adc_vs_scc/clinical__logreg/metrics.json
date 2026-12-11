@@ -1,0 +1,55 @@
+{
+  "n_patients": 311,
+  "auc": 0.6874098360655737,
+  "balanced_accuracy": 0.6184918032786886,
+  "brier": 0.4437671966892735,
+  "per_class": {
+    "adenocarcinoma": {
+      "n": 250,
+      "sensitivity": 0.696,
+      "specificity": 0.5409836065573771
+    },
+    "squamous_cell": {
+      "n": 61,
+      "sensitivity": 0.5409836065573771,
+      "specificity": 0.696
+    }
+  },
+  "confusion_matrix": [
+    [
+      174,
+      76
+    ],
+    [
+      28,
+      33
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.6874098360655737,
+    "ci_low": 0.6209754098360656,
+    "ci_high": 0.750567213114754,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.6184918032786886,
+    "ci_low": 0.5515032786885246,
+    "ci_high": 0.6878688524590164,
+    "n_boot": 2000
+  },
+  "auc_per_repeat": {
+    "mean": 0.6897704918032785,
+    "sd": 0.023801415724415024,
+    "values": [
+      0.7091147540983607,
+      0.7019344262295082,
+      0.6488524590163933,
+      0.6980327868852458,
+      0.6909180327868852
+    ]
+  },
+  "task": "adc_vs_scc",
+  "features": "clinical",
+  "model": "logreg",
+  "n_features_input": 3
+}

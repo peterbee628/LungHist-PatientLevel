@@ -1,0 +1,62 @@
+{
+  "n_patients": 311,
+  "auc": 0.7567868852459018,
+  "balanced_accuracy": 0.5949508196721311,
+  "brier": 0.2792938218790333,
+  "per_class": {
+    "adenocarcinoma": {
+      "n": 250,
+      "sensitivity": 0.944,
+      "specificity": 0.2459016393442623
+    },
+    "squamous_cell": {
+      "n": 61,
+      "sensitivity": 0.2459016393442623,
+      "specificity": 0.944
+    }
+  },
+  "confusion_matrix": [
+    [
+      236,
+      14
+    ],
+    [
+      46,
+      15
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.7567868852459018,
+    "ci_low": 0.6836,
+    "ci_high": 0.8206622950819671,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.5949508196721311,
+    "ci_low": 0.5395737704918032,
+    "ci_high": 0.6503729508196718,
+    "n_boot": 2000
+  },
+  "auc_per_repeat": {
+    "mean": 0.6816065573770491,
+    "sd": 0.04007411837731962,
+    "values": [
+      0.6853770491803278,
+      0.6790819672131148,
+      0.6389508196721312,
+      0.6591475409836067,
+      0.7454754098360655
+    ]
+  },
+  "task": "adc_vs_scc",
+  "features": "ct_cube",
+  "model": "deep_ctfm3d",
+  "repeats": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "derived_from": "three_class model"
+}
