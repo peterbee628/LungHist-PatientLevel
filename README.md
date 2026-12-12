@@ -1,5 +1,7 @@
 # LungHist-PatientLevel
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25115537.svg)](https://doi.org/10.5281/zenodo.25115537)
+
 Code, fixed folds and patient-level predictions for:
 
 > Chou L-F, Peng B-R, Chien S-W. **Tumour size, not tumour biology: patient-level evaluation and external validation of CT-based prediction of lung cancer histology.** Manuscript under review (2026).

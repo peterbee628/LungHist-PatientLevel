@@ -4,6 +4,7 @@ title: "LungHist-PatientLevel: patient-level evaluation and external validation 
 type: software
 license: MIT
 version: 1.0.0
+doi: 10.5281/zenodo.25115537
 repository-code: "https://github.com/peterbee628/LungHist-PatientLevel"
 authors:
   - family-names: Chou
