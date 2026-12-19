@@ -2,7 +2,8 @@
 
 Observed SCC proportion against mean predicted probability in quintiles of the
 prediction (logistic models fitted on all internal ADC/SCC patients, applied
-unchanged). Calibration slope from the validation metrics.
+unchanged; 2.5D MIL: five seed models trained on all internal patients,
+averaged). Calibration slope from the validation metrics.
 
     python manuscript/figures/fig5_calibration.py
 """
@@ -17,13 +18,16 @@ from _style import DATA, GRID, INK, INK2, MODEL_COLOR, MODEL_LABEL, save, setup
 
 setup()
 COHORTS = [("nsclc_radiomics", "NSCLC-Radiomics"), ("nsclc_radiogenomics", "NSCLC Radiogenomics")]
-SETS = ["size", "radiomics_tumour", "radiomics_box"]
+SETS = ["size", "radiomics_tumour", "radiomics_box", "deep_mil2d"]
 
-fig, axes = plt.subplots(1, 2, figsize=(6.4, 3.1), gridspec_kw={"wspace": 0.3})
+fig, axes = plt.subplots(1, 2, figsize=(6.4, 3.4), gridspec_kw={"wspace": 0.3})
 for a, (folder, title) in enumerate(COHORTS):
     ax = axes[a]
     pred = pd.read_csv(DATA / "external" / folder / "validation" / "predictions.csv")
     meta = json.loads((DATA / "external" / folder / "validation" / "metrics.json").read_text())
+    deep = pd.read_csv(DATA / "external" / folder / "validation_deep" / "predictions.csv")
+    pred = pred.merge(deep[["patient", "deep_mil2d"]], on="patient", how="left")
+    meta["deep_mil2d"] = json.loads((DATA / "external" / folder / "validation_deep" / "metrics.json").read_text())
     ax.plot([0, 1], [0, 1], color=GRID, lw=0.9, zorder=0)
     prev = pred.label.mean()
     ax.axhline(prev, color=INK2, lw=0.7, ls=(0, (2, 2)))

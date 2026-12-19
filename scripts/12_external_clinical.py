@@ -11,7 +11,8 @@ For each cohort, logistic models on exactly those variables (clinical) and on
 those variables + log tumour/box volume (clinical_size) are fitted once on all
 internal ADC/SCC patients (same pipeline and inner CV as step 9) and applied
 unchanged. Also reports within-cohort nested CV of the same feature sets.
-Writes data/external/<cohort>/validation/clinical_metrics.md.
+Writes data/external/<cohort>/validation/clinical_metrics.md and
+clinical_predictions.csv (transferred P(SCC) per patient).
 """
 
 import sys
@@ -76,11 +77,13 @@ def main():
                  f"Variables available in this cohort: {', '.join(cols)}. Missing values imputed inside the pipeline.",
                  "", "| Features | Transferred AUC (95% CI) | Cal. slope | Δ vs size (95% CI), p | "
                      "Within-cohort nested CV AUC (95% CI) |", "|---|---|---|---|---|"]
+        preds = pd.DataFrame({"label": y_ext})
         splits = make_splits(y_ext.index.tolist(), ec.histology.tolist(), n_folds=5, n_repeats=5, seed=42)
         for name in ("clinical", "clinical_size"):
             search = ext.fit_final(sets_in[name], y_in.loc[sets_in[name].index])
             p = search.predict_proba(sets_ext[name])
             m = summarize(y_ext.to_numpy(), p, ext.NAMES)
+            preds[name] = p[:, 1]
             _, slope = ext.calibration(y_ext.to_numpy(), p[:, 1])
             common = y_ext.index.intersection(size_pred.index)
             pi = pd.Series(p[:, 1], index=y_ext.index).loc[common].to_numpy()
@@ -92,6 +95,7 @@ def main():
             lines.append(f"| {name} | {a['estimate']:.3f} ({a['ci_low']:.3f}-{a['ci_high']:.3f}) | {slope:.2f} | "
                          f"{d['difference']:+.3f} ({d['ci_low']:+.3f} to {d['ci_high']:+.3f}), {d['p_value']:.3f} | "
                          f"{w['estimate']:.3f} ({w['ci_low']:.3f}-{w['ci_high']:.3f}) |")
+        preds.rename_axis("patient").to_csv(base / "validation" / "clinical_predictions.csv", lineterminator="\n")
         (base / "validation" / "clinical_metrics.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
         print("\n".join(lines), "\n")
 

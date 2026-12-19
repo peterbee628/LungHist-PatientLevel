@@ -1,0 +1,74 @@
+{
+  "n_patients": 203,
+  "auc": 0.625515995872033,
+  "balanced_accuracy": 0.5899767801857585,
+  "brier": 0.5397990750053471,
+  "per_class": {
+    "adenocarcinoma": {
+      "n": 51,
+      "sensitivity": 0.6470588235294118,
+      "specificity": 0.5328947368421053
+    },
+    "squamous_cell": {
+      "n": 152,
+      "sensitivity": 0.5328947368421053,
+      "specificity": 0.6470588235294118
+    }
+  },
+  "confusion_matrix": [
+    [
+      33,
+      18
+    ],
+    [
+      71,
+      81
+    ]
+  ],
+  "auc_ci": {
+    "estimate": 0.625515995872033,
+    "ci_low": 0.5395994582043343,
+    "ci_high": 0.7034474974200206,
+    "n_boot": 2000
+  },
+  "balanced_accuracy_ci": {
+    "estimate": 0.5899767801857585,
+    "ci_low": 0.5114147961816305,
+    "ci_high": 0.661766318369453,
+    "n_boot": 2000
+  },
+  "calibration_intercept": 1.389907300471724,
+  "calibration_slope": 0.3346237242221832,
+  "auc_per_seed": [
+    0.62203302373581,
+    0.6206140350877193,
+    0.6243550051599587,
+    0.6142285861713106,
+    0.6269349845201239
+  ],
+  "model": "deep_mil2d",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trained_on": "all internal Lung-PET-CT-Dx patients (A/G/B)",
+  "paired_vs": {
+    "size": {
+      "difference": 0.11674406604747156,
+      "ci_low": 0.032498065015479916,
+      "ci_high": 0.2066627966976265,
+      "p_value": 0.008,
+      "n": 203
+    },
+    "radiomics_tumour": {
+      "difference": 0.07236842105263153,
+      "ci_low": -0.004711687306501702,
+      "ci_high": 0.15879772961816296,
+      "p_value": 0.078,
+      "n": 203
+    }
+  }
+}

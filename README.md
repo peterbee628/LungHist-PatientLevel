@@ -27,12 +27,13 @@ The study asks how well CT predicts lung cancer histology when the **patient** i
 | Path | Content |
 |---|---|
 | `lunghist/` | Library code: annotations, DICOM loading, masks, features, nested CV, metrics, deep models, external contours |
-| `scripts/00–13` | The pipeline, step by step (see below) |
+| `scripts/00–15` | The pipeline, step by step (see below) |
 | `tests/` | Unit tests, including a leakage check and a synthetic TCIA-layout phantom |
 | `data/splits.json` | The fixed patient-level folds (5 folds × 5 repeats, seed 42) used by every model |
 | `results/<task>/<run>/` | Patient-level out-of-fold predictions, metrics with 95% CIs and chosen hyper-parameters for every model |
 | `results/<task>/comparison.md` | All models of a task with paired bootstrap comparisons |
 | `data/external/<cohort>/validation/`, `within_cv/` | External predictions and metrics (transferred and re-trained) |
+| `data/external/<cohort>/validation_deep/` | External validation of the 2.5D MIL model and its paired comparisons |
 | `manuscript/figures/` | Every figure as a `.py` script, a 600 dpi `.png` and an editable `.svg`; see `FIGURES.md` |
 
 No images or clinical files are redistributed. Everything is rebuilt from TCIA with the scripts below. Patient identifiers in the result files are the public TCIA identifiers.
@@ -125,6 +126,18 @@ python scripts/04_run_baselines.py --task adc_vs_scc --features clinical clinica
 python scripts/12_external_clinical.py
 # 13. subgroup AUCs (sex, smoking) for ADC vs SCC -> results/adc_vs_scc/subgroups.md
 python scripts/13_subgroups.py
+# 14. external validation of the 2.5D MIL model: context cubes for the external A/G
+#     patients (re-downloads their CT; the crops above are unchanged), then five
+#     seed models trained on all internal patients and applied unchanged (GPU)
+python scripts/08_external_cohort.py --collection NSCLC-Radiomics \
+    --out data/external/nsclc_radiomics/context_build \
+    --patients_file data/external/nsclc_radiomics/deep_patients.txt --context_mm 128
+python scripts/08_external_cohort.py --collection "NSCLC Radiogenomics" \
+    --out data/external/nsclc_radiogenomics/context_build \
+    --patients_file data/external/nsclc_radiogenomics/deep_patients.txt --context_mm 128
+python scripts/14_external_deep.py --external data/external/nsclc_radiomics data/external/nsclc_radiogenomics
+# 15. paired comparison of the MIL model with every transferred comparator
+python scripts/15_external_deep_compare.py
 ```
 
 ### External validation

@@ -2,7 +2,7 @@
 
     a  development cohort: CT models look good, but size alone is close
     b  why: SCC tumours are much larger than ADC only in the development cohort
-    c  external cohorts: image models collapse, clinical variables transport
+    c  external cohorts: size and radiomics collapse; deep MIL and clinical keep modest AUCs
 
     python manuscript/figures/fig0_graphical_abstract.py
 
@@ -46,7 +46,9 @@ for folder, label in COHORTS:
     clin = read_md_table(base / "clinical_metrics.md", "| Features |").set_index("Features")
     ext[label] = {"size": parse_ci(val.loc["size", "AUC (95% CI)"]),
                   "radiomics_tumour": parse_ci(val.loc["radiomics_tumour", "AUC (95% CI)"]),
-                  "clinical": parse_ci(clin.loc["clinical", "Transferred AUC (95% CI)"])}
+                  "clinical": parse_ci(clin.loc["clinical", "Transferred AUC (95% CI)"]),
+                  "deep_mil2d": parse_ci(read_md_table(DATA / "external" / folder / "validation_deep" / "metrics.md",
+                                                       "| Model |").set_index("Model").loc["deep_mil2d", "AUC (95% CI)"])}
 
 # ---- figure --------------------------------------------------------------
 fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.75), gridspec_kw={"width_ratios": [1.05, 1.0, 1.2], "wspace": 0.7})
@@ -89,12 +91,13 @@ ax.set_title("SCC much larger only\nin development data", fontsize=8)
 
 # c) external
 ax = axes[2]
-series = [("radiomics_tumour", "Radiomics", "o"), ("size", "Size only", "s"), ("clinical", "Clinical (age, sex ± smoking)", "D")]
+series = [("radiomics_tumour", "Radiomics", "o"), ("size", "Size only", "s"), ("deep_mil2d", "Deep learning (2.5D MIL)", "^"),
+          ("clinical", "Clinical (age, sex ± smoking)", "D")]
 xs = {"Development": 0, **{lab: j + 1 for j, (_, lab) in enumerate(COHORTS)}}
-devc = {"radiomics_tumour": dev["radiomics_tumour"], "size": dev["size"]}
+devc = {"radiomics_tumour": dev["radiomics_tumour"], "size": dev["size"], "deep_mil2d": dev["deep_mil2d"]}
 for s_i, (k, lab, mk) in enumerate(series):
     col = MODEL_COLOR[k]
-    off = (s_i - 1) * 0.16
+    off = (s_i - 1.5) * 0.13
     pts = ([(0, devc[k][0])] if k in devc else []) + [(xs[c] + off, ext[c][k][0]) for _, c in COHORTS]
     for _, c in COHORTS:
         est, lo, hi = ext[c][k]
@@ -112,13 +115,13 @@ ax.set_xlim(-0.4, 2.5)
 ax.set_ylim(0.28, 0.92)
 ax.set_ylabel("AUC (95% CI)")
 ax.grid(axis="y", color=GRID, lw=0.5)
-ax.set_title("External cohorts: image models\ncollapse, clinical transports", fontsize=8)
+ax.set_title("External cohorts: size and radiomics\ncollapse; deep MIL, clinical modest", fontsize=8)
 ax.legend(loc="lower left", bbox_to_anchor=(0.0, 0.0), fontsize=5.8, handlelength=1.6, borderaxespad=0.1)
 
 for a_i, ax in enumerate(axes):
     ax.text(-0.02 if a_i else -0.62, 1.2, "abc"[a_i], transform=ax.transAxes, fontsize=10, fontweight="bold",
             color=INK, va="bottom")
 fig.text(0.5, -0.1, "CT 'histology' prediction in Lung-PET-CT-Dx is largely tumour size, a cohort-specific shortcut; "
-         "report size and clinical baselines and validate externally.", ha="center", fontsize=7, color=INK,
+         "only deep MIL kept modest external discrimination, no better than clinical variables.", ha="center", fontsize=7, color=INK,
          style="italic")
 save(fig, "fig0_graphical_abstract")

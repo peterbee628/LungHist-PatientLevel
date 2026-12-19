@@ -10,7 +10,7 @@ SEG), this downloads the segmentation and the CT series it references into a
 temporary folder, turns the contour into one box per axial slice (as the
 Lung-PET-CT-Dx readers drew them), runs the same crop / threshold-mask step as
 step 01 and saves <out>/crops/<patient>.npz (with the expert contour as
-'gtv'). The raw DICOM is then deleted, so only a few GB of disk is needed.
+'gtv'; with --context_mm 128 also the deep models' context cube). The raw DICOM is then deleted, so only a few GB of disk is needed.
 
 Writes <out>/cohort.csv (one row per patient, appended as it goes; rerunning
 skips patients already done). Histology is NOT in the images: join it later
@@ -100,7 +100,7 @@ def process_patient(patient, series, work, out, args):
             return {**row, "status": "empty_gtv"}
         box = box_mask_from_slices(vol.hu.shape, boxes)
         row.update(crop_and_save(patient, vol, box, out / "crops", args.margin_mm, args.iso_spacing,
-                                 args.threshold_hu, extra_masks={"gtv": gtv}))
+                                 args.threshold_hu, context_mm=args.context_mm, extra_masks={"gtv": gtv}))
         return row
     except Exception as exc:  # keep going; the row records the failure
         return {**row, "status": "error", "error": f"{type(exc).__name__}: {exc}"[:300],
@@ -122,6 +122,9 @@ def main():
     ap.add_argument("--margin_mm", type=float, default=10.0)
     ap.add_argument("--iso_spacing", type=float, default=1.0)
     ap.add_argument("--threshold_hu", type=float, default=-500.0)
+    ap.add_argument("--context_mm", type=float, default=0.0,
+                    help="also save the fixed-size context cube used by the deep models (e.g. 128)")
+    ap.add_argument("--patients_file", type=Path, default=None, help="text file, one patient ID per line")
     args = ap.parse_args()
 
     work = args.work or args.out / "_tmp"
@@ -131,6 +134,8 @@ def main():
     for s in series:
         by_patient.setdefault(s["PatientID"], []).append(s)
     patients = sorted(p for p, ss in by_patient.items() if any(s["Modality"] in ("RTSTRUCT", "SEG") for s in ss))
+    if args.patients_file:
+        args.patients = (args.patients or []) + args.patients_file.read_text().split()
     if args.patients:
         patients = [p for p in patients if p in set(args.patients)]
 
