@@ -11,21 +11,21 @@ authors:
   - family-names: Chou
     given-names: Lien-Feng
     affiliation: "Central Taiwan University of Science and Technology; Nantou Hospital, Ministry of Health and Welfare"
-  - family-names: Peng
-    given-names: Bing-Ru
-    affiliation: "Central Taiwan University of Science and Technology"
   - family-names: Chien
     given-names: Shou-Wei
     affiliation: "Nantou Hospital, Ministry of Health and Welfare"
+  - family-names: Yang
+    given-names: Feng-Jung
+    affiliation: "College of Medicine, National Taiwan University; National Taiwan University Hospital"
 preferred-citation:
   type: article
   title: "Tumour size as a shortcut in CT-based prediction of lung cancer histology: patient-level evaluation and external validation of radiomics and deep learning"
   authors:
     - family-names: Chou
       given-names: Lien-Feng
-    - family-names: Peng
-      given-names: Bing-Ru
     - family-names: Chien
       given-names: Shou-Wei
+    - family-names: Yang
+      given-names: Feng-Jung
   year: 2026
   notes: "Manuscript under review; journal, volume and DOI to be added on publication."

@@ -4,7 +4,7 @@
 
 Code, fixed folds and patient-level predictions for:
 
-> Chou L-F, Peng B-R, Chien S-W. **Tumour size, not tumour biology: patient-level evaluation and external validation of CT-based prediction of lung cancer histology.** Manuscript under review (2026).
+> Chou L-F, Chien S-W, Yang F-J. **Tumour size as a shortcut in CT-based prediction of lung cancer histology: patient-level evaluation and external validation of radiomics and deep learning.** Manuscript under review (2026).
 
 The study asks how well CT predicts lung cancer histology when the **patient** is the unit of analysis. It measures what the models add beyond **tumour size** and **simple clinical variables**, and tests whether they **transport** to independent cohorts.
 
