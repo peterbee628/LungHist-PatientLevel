@@ -19,7 +19,7 @@ authors:
     affiliation: "College of Medicine, National Taiwan University; National Taiwan University Hospital"
 preferred-citation:
   type: article
-  title: "Tumour size as a shortcut in CT-based prediction of lung cancer histology: patient-level evaluation and external validation of radiomics and deep learning"
+  title: "Tumour size as a shortcut in CT-based prediction of lung cancer histology: a patient-level study with external validation of radiomics and deep learning models"
   authors:
     - family-names: Chou
       given-names: Lien-Feng
