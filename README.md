@@ -1,6 +1,6 @@
 # LungHist-PatientLevel
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25115537.svg)](https://doi.org/10.5281/zenodo.25115537)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25115536.svg)](https://doi.org/10.5281/zenodo.25115536)
 
 Code, fixed folds and patient-level predictions for:
 
